@@ -1,0 +1,6 @@
+{
+  "name": "Subtitle AI",
+  "description": "AI Subtitle Processor + Character Splitter + Translator + Backup System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
